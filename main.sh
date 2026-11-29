@@ -41,7 +41,7 @@ format_disk() {
     mount -t vfat -v -o "${efi_options}" "${efi}" /mnt/boot
 }
 
-post_install() {
+configurate_chroot() {
     local password="${1}"
 
     mount -o bind,ro -v /tmp/arch /mnt/mnt
@@ -61,7 +61,7 @@ main() {
     setup_pacman "${tmp_dir}"
     format_disk
     pacstrap /mnt $(cat "${tmp_dir}/packages")
-    post_install "${password}"
+    configurate_chroot "${password}"
     end
 }
 
