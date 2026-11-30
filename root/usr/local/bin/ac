@@ -13,6 +13,7 @@ main() {
     adb tcpip 5555
 
     echo '- Disconnect your device from USB'
+    sleep 1
     adb wait-for-usb-disconnect
     adb connect "${ip}:5555"
 }
