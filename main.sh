@@ -60,7 +60,7 @@ main() {
 
     setup_pacman "${tmp_dir}"
     format_disk
-    pacstrap /mnt $(cat "${tmp_dir}/packages")
+    pacstrap -c /mnt $(cat "${tmp_dir}/packages")
     configurate_chroot "${password}"
     end
 }
