@@ -38,7 +38,6 @@ networkmanager
 android-tools
 opendoas
 flatpak
-zram-generator
 nano
 bash-completion
 python
