@@ -20,7 +20,6 @@ configure_system() {
     hwclock -uw
 
     cp -TR --no-preserve=mode /mnt/root /
-    pacman -Scc --noconfirm
     bootctl install --esp-path=/boot
 
     usermod --lock -s /usr/bin/nologin root
