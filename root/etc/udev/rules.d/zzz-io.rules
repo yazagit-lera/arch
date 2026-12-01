@@ -1,2 +1,2 @@
-ACTION=="add", SUBSYSTEM=="block", ENV{DEVTYPE}!="partition",\
+ACTION=="add", SUBSYSTEM=="block", ENV{DEVTYPE}!="partition", \
     ATTR{queue/rotational}="0", ATTR{queue/scheduler}="kyber"
