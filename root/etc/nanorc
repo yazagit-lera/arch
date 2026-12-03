@@ -10,7 +10,6 @@ set linenumbers
 set autoindent
 set smarthome
 set tabsize 4
-set atblanks
 set minibar
 set nohelp
 set unix
