@@ -1,6 +1,6 @@
 base
 linux
-booster
+mkinitcpio
 xdg-user-dirs
 
 amd-ucode
