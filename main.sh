@@ -49,11 +49,6 @@ configurate_chroot() {
     umount -v /mnt/mnt
 }
 
-end() {
-    umount -vR /mnt
-    systemctl poweroff
-}
-
 main() {
     local password="${1}"
     local tmp_dir="${2}"
@@ -62,7 +57,7 @@ main() {
     format_disk
     pacstrap -c /mnt $(cat "${tmp_dir}/packages")
     configurate_chroot "${password}"
-    end
+    systemctl poweroff
 }
 
 main "${1}" "${2}"
