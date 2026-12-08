@@ -8,7 +8,7 @@ configure_services() {
         NetworkManager gdm systemd-timesyncd bluetooth \
         nftables systemd-oomd fstrim.timer
 
-    systemctl mask NetworkManager-wait-online
+    systemctl mask NetworkManager-wait-online sshd
 }
 
 configure_system() {
