@@ -1,7 +1,6 @@
 base
 linux
 mkinitcpio
-xdg-user-dirs
 
 amd-ucode
 linux-firmware-realtek
@@ -33,6 +32,7 @@ noto-fonts-emoji
 adwaita-fonts
 ttf-droid
 
+apparmor
 alacritty
 networkmanager
 android-tools
