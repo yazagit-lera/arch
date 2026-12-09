@@ -3,7 +3,7 @@
     "close_on_leave": false,
     "discord_rpc_enabled": false,
     "discord_rpc_show_join_button": false,
-    "enable_gamemode": true,
+    "enable_gamemode": false,
     "enable_hidpi": false,
     "fflags": {
         "FFlagExample": false
